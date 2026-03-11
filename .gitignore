@@ -1,0 +1,25 @@
+# Plugins de terceros
+plugins/*/
+
+# Temas de terceros (solo versionar nuestro child theme)
+themes/hello-elementor/
+themes/twentytwentyfive/
+themes/twentytwentyfour/
+themes/twentytwentythree/
+
+# Uploads
+uploads/
+
+# Cache
+cache/
+
+# Wflogs
+wflogs/
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+
+# WordPress core
+index.php
+upgrade/
